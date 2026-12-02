@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Справочник формул — Геометрия ОГЭ</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body data-role="guest" class="ref-page">
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="index.html">
+      <span class="brand-mark">△</span>
+      <span class="brand-text">
+        <strong>Геометрия ОГЭ</strong>
+        <small>задания 15–19 и 23–25</small>
+      </span>
+    </a>
+
+    <nav class="header-nav">
+      <a href="index.html">Задания</a>
+      <a href="reference.html" class="active">Справочник</a>
+      <a href="index.html#how" class="nav-how">Как устроено</a>
+    </nav>
+
+    <div class="auth">
+      <a class="btn btn-ghost" href="index.html#board">К заданиям</a>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="ref-hero wrap">
+    <p class="eyebrow">Шпаргалка · геометрия 7–9 класс</p>
+    <h1>Справочник формул</h1>
+    <p class="lead">
+      Всё, что реально нужно для заданий 15–19 и 23–25: треугольники, окружность,
+      четырёхугольники, площади и подобие. Ищите по названию или формуле, у каждой —
+      ссылки на соответствующие номера заданий.
+    </p>
+
+    <div class="ref-tools">
+      <div class="search ref-search">
+        <span class="search-ico">⌕</span>
+        <input id="refSearch" type="search" placeholder="Найти формулу: площадь, радиус, sin, трапеция…" autocomplete="off">
+      </div>
+      <button class="btn btn-soft" id="printBtn" type="button">Распечатать</button>
+    </div>
+
+    <nav class="ref-nav" id="refNav"></nav>
+  </section>
+
+  <section class="wrap ref-body">
+    <div id="refRoot"></div>
+    <div id="refEmpty" class="empty" hidden>
+      <div class="empty-ico">⌕</div>
+      <p>Формула не нашлась. Попробуйте другое слово — например, «медиана» или «касательная».</p>
+      <button class="btn btn-soft" id="refReset" type="button">Сбросить поиск</button>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <p>Справочник по геометрии ОГЭ · <a href="index.html">к заданиям</a></p>
+    <p class="muted">Формулы собраны по кодификатору ФИПИ и материалам math-oge.sdamgia.ru.</p>
+  </div>
+</footer>
+
+<script src="reference.js"></script>
+</body>
+</html>

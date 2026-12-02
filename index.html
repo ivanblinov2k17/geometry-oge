@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Геометрия ОГЭ — тренажёр заданий 15–19 и 23–25</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body data-role="guest">
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="#top">
+      <span class="brand-mark">△</span>
+      <span class="brand-text">
+        <strong>Геометрия ОГЭ</strong>
+        <small>задания 15–19 и 23–25</small>
+      </span>
+    </a>
+
+    <nav class="header-nav">
+      <a href="#board" class="active">Задания</a>
+      <a href="reference.html">Справочник</a>
+      <a href="#how" class="nav-how">Как устроено</a>
+    </nav>
+
+    <div class="auth">
+      <span class="role-chip" id="roleChip" hidden></span>
+      <button class="btn btn-ghost" id="loginBtn" type="button">Вход</button>
+      <button class="btn btn-ghost" id="logoutBtn" type="button" hidden>Выйти</button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero wrap">
+    <div class="hero-copy">
+      <p class="eyebrow">Решу ОГЭ · математика · геометрия</p>
+      <h1>Все прототипы геометрии <span>в одном месте</span></h1>
+      <p class="lead">
+        Задания 15–19 и 23–25, сгруппированные по формулам: пример с решением и кнопка
+        «показать похожие». Решения видит учитель, ученик тренируется на условиях.
+      </p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#board">Смотреть задания</a>
+        <button class="btn btn-soft" id="heroStudent" type="button">Вход ученика</button>
+        <button class="btn btn-ghost" id="heroTeacher" type="button">Вход учителя</button>
+      </div>
+      <ul class="stats" id="stats">
+        <li><b id="statTasks">—</b><span>заданий</span></li>
+        <li><b id="statGroups">—</b><span>подтем</span></li>
+        <li><b>8</b><span>номеров</span></li>
+        <li><b>11</b><span>баллов из 31</span></li>
+      </ul>
+    </div>
+    <aside class="hero-card">
+      <div class="hero-card-head">
+        <span class="dot"></span> Доступ по ролям
+      </div>
+      <div class="role-line">
+        <div class="role-ico">У</div>
+        <div><b>Ученик</b><span>условия, примеры, тренировка</span></div>
+      </div>
+      <div class="role-line">
+        <div class="role-ico teacher">П</div>
+        <div><b>Учитель</b><span>все решения и ответы</span></div>
+      </div>
+      <p class="hero-note">Вход открывается кнопкой в шапке. Демо-пароль учителя — <code>teacher</code>.</p>
+    </aside>
+  </section>
+
+  <section class="board wrap" id="board">
+    <div class="board-head">
+      <div>
+        <h2>Каталог заданий</h2>
+        <p class="muted">Выберите номер задания, подтему или найдите задачу по тексту.</p>
+      </div>
+      <div class="search">
+        <span class="search-ico">⌕</span>
+        <input id="searchInput" type="search" placeholder="Поиск по условию: трапеция, радиус, sin…" autocomplete="off">
+      </div>
+    </div>
+
+    <div class="tabs" id="taskTabs" role="tablist"></div>
+    <div class="chips" id="subtypeChips"></div>
+
+    <div class="board-meta">
+      <span id="foundCount">—</span>
+      <span class="muted" id="roleHint"></span>
+    </div>
+
+    <div id="cards" class="cards"></div>
+    <div id="empty" class="empty" hidden>
+      <div class="empty-ico">⌕</div>
+      <p>Ничего не нашлось. Попробуйте другой запрос или сбросьте фильтры.</p>
+      <button class="btn btn-soft" id="resetFilters" type="button">Сбросить фильтры</button>
+    </div>
+  </section>
+
+  <section class="how wrap" id="how">
+    <h2>Как это работает</h2>
+    <div class="how-grid">
+      <div class="how-card">
+        <span>1</span>
+        <h3>Выберите номер</h3>
+        <p>15–19 — часть 1 с кратким ответом, по 1 баллу. 23–25 — часть 2 с решением, по 2 балла.</p>
+      </div>
+      <div class="how-card">
+        <span>2</span>
+        <h3>Разберите пример</h3>
+        <p>В каждой подтеме первая задача — образец с готовым решением (его видит учитель).</p>
+      </div>
+      <div class="how-card">
+        <span>3</span>
+        <h3>Откройте похожие</h3>
+        <p>Кнопка «показать ещё» добавляет остальные прототипы этой подтемы — всего 300+ задач.</p>
+      </div>
+      <div class="how-card">
+        <span>4</span>
+        <h3>Войдите по роли</h3>
+        <p>Ученик видит условия, учитель — ещё и решения с ответами. Роль хранится в браузере.</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <p>Данные: каталог <a href="https://math-oge.sdamgia.ru/prob_catalog" target="_blank" rel="noopener">math-oge.sdamgia.ru</a>, декабрь 2026.</p>
+    <p class="muted">Демо-страница: вход и роли работают локально в браузере, без сервера.</p>
+  </div>
+</footer>
+
+<div class="modal" id="loginModal" hidden>
+  <div class="modal-backdrop" data-close></div>
+  <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="loginTitle">
+    <button class="modal-close" type="button" data-close aria-label="Закрыть">×</button>
+    <h2 id="loginTitle">Вход</h2>
+    <p class="muted">Выберите роль — от неё зависит, видны ли решения.</p>
+
+    <div class="role-switch" id="roleSwitch">
+      <button type="button" class="active" data-role="student">Ученик</button>
+      <button type="button" data-role="teacher">Учитель</button>
+    </div>
+
+    <form id="loginForm">
+      <label>
+        <span>Имя</span>
+        <input id="nameInput" type="text" placeholder="Например, Анна" autocomplete="name" required>
+      </label>
+      <label id="passwordRow" hidden>
+        <span>Пароль учителя</span>
+        <input id="passInput" type="password" placeholder="teacher" autocomplete="current-password">
+        <small class="hint">Демо-пароль: <code>teacher</code></small>
+      </label>
+      <p class="form-error" id="formError" hidden>Неверный пароль. Демо-пароль: <code>teacher</code>.</p>
+      <button class="btn btn-primary btn-block" type="submit" id="submitLogin">Войти</button>
+    </form>
+
+    <p class="modal-note">
+      Учителю открываются решения и ответы всех задач. Ученик видит условия и примеры без решений.
+    </p>
+  </div>
+</div>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
